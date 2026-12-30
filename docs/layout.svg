@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" font-family="Segoe UI,Helvetica,Arial,sans-serif" role="img"><title>Interleaved weight and input layout of the packed-load 2×3 kernel</title><defs><marker id="m" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#57606a"/></marker></defs><rect width="960" height="600" fill="#ffffff"/>
+<rect x="10" y="10" width="400" height="300" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="26" y="36" font-size="16" text-anchor="start" fill="#1f2328" font-weight="bold">1. Weights: interleaved offline</text>
+<text x="26" y="56" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">two filters f, g; int8, one byte per box</text>
+<text x="100" y="100" font-size="14" text-anchor="end" fill="#1f2328" font-weight="normal">filter f</text>
+<rect x="112" y="80" width="36" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="130.0" y="100.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="148" y="80" width="36" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="166.0" y="100.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">1</tspan></text>
+<rect x="184" y="80" width="36" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="202.0" y="100.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="220" y="80" width="36" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="238.0" y="100.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">3</tspan></text>
+<text x="100" y="136" font-size="14" text-anchor="end" fill="#1f2328" font-weight="normal">filter g</text>
+<rect x="112" y="116" width="36" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="130.0" y="136.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="148" y="116" width="36" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="166.0" y="136.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">1</tspan></text>
+<rect x="184" y="116" width="36" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="202.0" y="136.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="220" y="116" width="36" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="238.0" y="136.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">3</tspan></text>
+<line x1="210" y1="196" x2="210" y2="230" stroke="#57606a" stroke-width="1.8" marker-end="url(#m)"/>
+<rect x="54" y="238" width="37" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="72.5" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="91" y="238" width="37" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="109.5" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="128" y="238" width="37" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="146.5" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="165" y="238" width="37" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="183.5" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="54" y="238" width="148" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="128" y="290" font-size="13" text-anchor="middle" fill="#57606a" font-weight="normal">even step: 1 word</text>
+<rect x="218" y="238" width="37" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="236.5" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">1</tspan></text>
+<rect x="255" y="238" width="37" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="273.5" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">1</tspan></text>
+<rect x="292" y="238" width="37" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="310.5" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">3</tspan></text>
+<rect x="329" y="238" width="37" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="347.5" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">3</tspan></text>
+<rect x="218" y="238" width="148" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="292" y="290" font-size="13" text-anchor="middle" fill="#57606a" font-weight="normal">odd step: 1 word</text>
+<rect x="425" y="10" width="525" height="300" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="441" y="36" font-size="16" text-anchor="start" fill="#1f2328" font-weight="bold">2. Inputs: interleaved at run time</text>
+<text x="441" y="56" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">three positions a, b, c; int8 is widened to int16</text>
+<text x="600" y="90" font-size="14" text-anchor="end" fill="#1f2328" font-weight="normal">position a</text>
+<rect x="612" y="70" width="36" height="30" fill="#cdebd3" stroke="#8c959f"/>
+<text x="630.0" y="90.0" font-size="15" text-anchor="middle" fill="#1f2328">a<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="648" y="70" width="36" height="30" fill="#cdebd3" stroke="#8c959f"/>
+<text x="666.0" y="90.0" font-size="15" text-anchor="middle" fill="#1f2328">a<tspan font-size="11" dy="3">1</tspan></text>
+<rect x="684" y="70" width="36" height="30" fill="#cdebd3" stroke="#8c959f"/>
+<text x="702.0" y="90.0" font-size="15" text-anchor="middle" fill="#1f2328">a<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="720" y="70" width="36" height="30" fill="#cdebd3" stroke="#8c959f"/>
+<text x="738.0" y="90.0" font-size="15" text-anchor="middle" fill="#1f2328">a<tspan font-size="11" dy="3">3</tspan></text>
+<text x="600" y="126" font-size="14" text-anchor="end" fill="#1f2328" font-weight="normal">position b</text>
+<rect x="612" y="106" width="36" height="30" fill="#e3d5f3" stroke="#8c959f"/>
+<text x="630.0" y="126.0" font-size="15" text-anchor="middle" fill="#1f2328">b<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="648" y="106" width="36" height="30" fill="#e3d5f3" stroke="#8c959f"/>
+<text x="666.0" y="126.0" font-size="15" text-anchor="middle" fill="#1f2328">b<tspan font-size="11" dy="3">1</tspan></text>
+<rect x="684" y="106" width="36" height="30" fill="#e3d5f3" stroke="#8c959f"/>
+<text x="702.0" y="126.0" font-size="15" text-anchor="middle" fill="#1f2328">b<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="720" y="106" width="36" height="30" fill="#e3d5f3" stroke="#8c959f"/>
+<text x="738.0" y="126.0" font-size="15" text-anchor="middle" fill="#1f2328">b<tspan font-size="11" dy="3">3</tspan></text>
+<text x="600" y="162" font-size="14" text-anchor="end" fill="#1f2328" font-weight="normal">position c</text>
+<rect x="612" y="142" width="36" height="30" fill="#f8d3dc" stroke="#8c959f"/>
+<text x="630.0" y="162.0" font-size="15" text-anchor="middle" fill="#1f2328">c<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="648" y="142" width="36" height="30" fill="#f8d3dc" stroke="#8c959f"/>
+<text x="666.0" y="162.0" font-size="15" text-anchor="middle" fill="#1f2328">c<tspan font-size="11" dy="3">1</tspan></text>
+<rect x="684" y="142" width="36" height="30" fill="#f8d3dc" stroke="#8c959f"/>
+<text x="702.0" y="162.0" font-size="15" text-anchor="middle" fill="#1f2328">c<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="720" y="142" width="36" height="30" fill="#f8d3dc" stroke="#8c959f"/>
+<text x="738.0" y="162.0" font-size="15" text-anchor="middle" fill="#1f2328">c<tspan font-size="11" dy="3">3</tspan></text>
+<line x1="687" y1="196" x2="687" y2="230" stroke="#57606a" stroke-width="1.8" marker-end="url(#m)"/>
+<text x="700" y="218" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">add input offset, widen, interleave</text>
+<rect x="439" y="238" width="40" height="30" fill="#cdebd3" stroke="#8c959f"/>
+<text x="459.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">a<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="479" y="238" width="40" height="30" fill="#cdebd3" stroke="#8c959f"/>
+<text x="499.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">a<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="439" y="238" width="80" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="519" y="238" width="40" height="30" fill="#e3d5f3" stroke="#8c959f"/>
+<text x="539.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">b<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="559" y="238" width="40" height="30" fill="#e3d5f3" stroke="#8c959f"/>
+<text x="579.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">b<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="519" y="238" width="80" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="599" y="238" width="40" height="30" fill="#f8d3dc" stroke="#8c959f"/>
+<text x="619.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">c<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="639" y="238" width="40" height="30" fill="#f8d3dc" stroke="#8c959f"/>
+<text x="659.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">c<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="599" y="238" width="80" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="559" y="290" font-size="13" text-anchor="middle" fill="#57606a" font-weight="normal">even step: 3 words</text>
+<rect x="697" y="238" width="40" height="30" fill="#cdebd3" stroke="#8c959f"/>
+<text x="717.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">a<tspan font-size="11" dy="3">1</tspan></text>
+<rect x="737" y="238" width="40" height="30" fill="#cdebd3" stroke="#8c959f"/>
+<text x="757.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">a<tspan font-size="11" dy="3">3</tspan></text>
+<rect x="697" y="238" width="80" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="777" y="238" width="40" height="30" fill="#e3d5f3" stroke="#8c959f"/>
+<text x="797.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">b<tspan font-size="11" dy="3">1</tspan></text>
+<rect x="817" y="238" width="40" height="30" fill="#e3d5f3" stroke="#8c959f"/>
+<text x="837.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">b<tspan font-size="11" dy="3">3</tspan></text>
+<rect x="777" y="238" width="80" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="857" y="238" width="40" height="30" fill="#f8d3dc" stroke="#8c959f"/>
+<text x="877.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">c<tspan font-size="11" dy="3">1</tspan></text>
+<rect x="897" y="238" width="40" height="30" fill="#f8d3dc" stroke="#8c959f"/>
+<text x="917.0" y="258.0" font-size="15" text-anchor="middle" fill="#1f2328">c<tspan font-size="11" dy="3">3</tspan></text>
+<rect x="857" y="238" width="80" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="817" y="290" font-size="13" text-anchor="middle" fill="#57606a" font-weight="normal">odd step: 3 words</text>
+<rect x="10" y="325" width="940" height="265" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="26" y="351" font-size="16" text-anchor="start" fill="#1f2328" font-weight="bold">3. One even step of the inner loop</text>
+<text x="26" y="371" font-size="13" text-anchor="start" fill="#57606a" font-weight="normal">2 load instructions, 12 products; the odd step repeats it with indices 1 and 3</text>
+<text x="118" y="424" font-size="15" text-anchor="middle" fill="#1f2328" font-weight="bold" font-family="Consolas,Menlo,monospace">LDR</text>
+<text x="118" y="442" font-size="13" text-anchor="middle" fill="#57606a" font-weight="normal">1 word</text>
+<rect x="44" y="455" width="37" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="62.5" y="475.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="81" y="455" width="37" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="99.5" y="475.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="118" y="455" width="37" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="136.5" y="475.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="155" y="455" width="37" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="173.5" y="475.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="44" y="455" width="148" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<text x="262" y="462" font-size="13" text-anchor="middle" fill="#1f2328" font-weight="normal" font-family="Consolas,Menlo,monospace">2 × SXTB16</text>
+<line x1="200" y1="480" x2="322" y2="480" stroke="#57606a" stroke-width="1.8" marker-end="url(#m)"/>
+<text x="426" y="411" font-size="15" text-anchor="end" fill="#1f2328" font-weight="bold" font-family="Consolas,Menlo,monospace">LDM</text>
+<text x="426" y="428" font-size="13" text-anchor="end" fill="#57606a" font-weight="normal">3 words</text>
+<rect x="482.5" y="400" width="40" height="30" fill="#cdebd3" stroke="#8c959f"/>
+<text x="502.5" y="420.0" font-size="15" text-anchor="middle" fill="#1f2328">a<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="522.5" y="400" width="40" height="30" fill="#cdebd3" stroke="#8c959f"/>
+<text x="542.5" y="420.0" font-size="15" text-anchor="middle" fill="#1f2328">a<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="482.5" y="400" width="80" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="647.5" y="400" width="40" height="30" fill="#e3d5f3" stroke="#8c959f"/>
+<text x="667.5" y="420.0" font-size="15" text-anchor="middle" fill="#1f2328">b<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="687.5" y="400" width="40" height="30" fill="#e3d5f3" stroke="#8c959f"/>
+<text x="707.5" y="420.0" font-size="15" text-anchor="middle" fill="#1f2328">b<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="647.5" y="400" width="80" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="812.5" y="400" width="40" height="30" fill="#f8d3dc" stroke="#8c959f"/>
+<text x="832.5" y="420.0" font-size="15" text-anchor="middle" fill="#1f2328">c<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="852.5" y="400" width="40" height="30" fill="#f8d3dc" stroke="#8c959f"/>
+<text x="872.5" y="420.0" font-size="15" text-anchor="middle" fill="#1f2328">c<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="812.5" y="400" width="80" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="334" y="452" width="40" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="354.0" y="472.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="374" y="452" width="40" height="30" fill="#cfe0f7" stroke="#8c959f"/>
+<text x="394.0" y="472.0" font-size="15" text-anchor="middle" fill="#1f2328">f<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="334" y="452" width="80" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="444" y="448" width="157" height="38" rx="4" fill="#ffffff" stroke="#8c959f"/>
+<text x="522.5" y="472" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="normal">sum += f<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan>a<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan> + f<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan>a<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan></text>
+<rect x="609" y="448" width="157" height="38" rx="4" fill="#ffffff" stroke="#8c959f"/>
+<text x="687.5" y="472" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="normal">sum += f<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan>b<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan> + f<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan>b<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan></text>
+<rect x="774" y="448" width="157" height="38" rx="4" fill="#ffffff" stroke="#8c959f"/>
+<text x="852.5" y="472" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="normal">sum += f<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan>c<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan> + f<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan>c<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan></text>
+<rect x="334" y="498" width="40" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="354.0" y="518.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">0</tspan></text>
+<rect x="374" y="498" width="40" height="30" fill="#fbdcc0" stroke="#8c959f"/>
+<text x="394.0" y="518.0" font-size="15" text-anchor="middle" fill="#1f2328">g<tspan font-size="11" dy="3">2</tspan></text>
+<rect x="334" y="498" width="80" height="30" fill="none" stroke="#1f2328" stroke-width="2"/>
+<rect x="444" y="494" width="157" height="38" rx="4" fill="#ffffff" stroke="#8c959f"/>
+<text x="522.5" y="518" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="normal">sum += g<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan>a<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan> + g<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan>a<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan></text>
+<rect x="609" y="494" width="157" height="38" rx="4" fill="#ffffff" stroke="#8c959f"/>
+<text x="687.5" y="518" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="normal">sum += g<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan>b<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan> + g<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan>b<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan></text>
+<rect x="774" y="494" width="157" height="38" rx="4" fill="#ffffff" stroke="#8c959f"/>
+<text x="852.5" y="518" font-size="14" text-anchor="middle" fill="#1f2328" font-weight="normal">sum += g<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan>c<tspan font-size="10" dy="3">0</tspan><tspan dy="-3">&#8203;</tspan> + g<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan>c<tspan font-size="10" dy="3">2</tspan><tspan dy="-3">&#8203;</tspan></text>
+<text x="687.5" y="565" font-size="13" text-anchor="middle" fill="#57606a" font-weight="normal">6 × SMLAD: one running sum per filter and position</text>
+<text x="118" y="512" font-size="12" text-anchor="middle" fill="#57606a" font-weight="normal">black outline = one 32-bit word</text>
+</svg>
